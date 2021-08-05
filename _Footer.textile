@@ -1,0 +1,19 @@
+//REQUIREMENT:GET 4 NUMBER FROM USER AND PRINT MALTIPIL VALUE
+int getNumberFromUser(){
+    int value;
+    printf("ENTER YOUR NUMBER ");                                           //GET 4 NUMBER FROM USER AND PRINT MALTIPIL VALUE
+    scanf("%d",&value);
+    return value;
+}
+int maltipilFourNumber(int first,int second,int third,int four){
+    return first*second*third*four;
+}
+#include<stdio.h>
+int main(){
+    int a=getNumberFromUser();
+    int b=getNumberFromUser();
+    int c=getNumberFromUser();
+    int d=getNumberFromUser();
+    int result=maltipilFourNumber(a,b,c,d);
+    printf("MALTIPIL VALUE IS %d",result);
+}!https://www.google.com/url?sa=i&url=https%3A%2F%2Fsketchfab.com%2F3d-models%2Fyts-yiffy-logo-398d292c8dca46129e3a72d1f7c4002b&psig=AOvVaw07rVzSnd8_tENa5R27Eez4&ust=1628265496121000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPjymeafmvICFQAAAAAdAAAAABAD(name)!
